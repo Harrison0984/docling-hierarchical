@@ -9,12 +9,7 @@ It takes a normal Docling PDF conversion result and improves the final document 
 - step-by-step instruction extraction
 - heading-aware document browsing
 
-It is a **PDF-only module**. It does not handle:
-
-- video alignment
-- subtitle generation
-- feedback analytics
-- multimodal auditing
+The module is intentionally narrow: it improves PDF structure after Docling conversion and exposes a small API for converting, postprocessing, and warming required Docling models.
 
 ## What it does
 
